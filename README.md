@@ -1,19 +1,19 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=3F51B5&center=true&vCenter=true&width=435&lines=Full+Stack+Developer+(MERN);Building+Scalable+Ed-Tech+Systems;Performance+%26+Optimization+Specialist;Open+Source+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=3F51B5&center=true&vCenter=true&width=435&lines=Full+Stack+Developer+(MERN);DSA+in+Java+%26+C%2B%2B;Super+60+Batch+Member;Scalable+System+Architecture" alt="Typing SVG" />
   
-  <img src="https://github.com/YourUsername/YourRepo/blob/main/profile-pic.png?raw=true" width="150" height="150" style="border-radius: 50%; border: 4px solid #3F51B5;" alt="Profile Pic"/>
+  <img src="https://github.com/YourUsername/YourRepo/blob/main/profile-pic.png?raw=true" width="150" height="150" style="border-radius: 50%; border: 4px solid #3F51B5;" alt="Nikhil Kumar"/>
 
-  <h1 align="center">Hi, I'm [Your Name]! <img src="https://media.giphy.com/media/hvRJCLFzcuSKM/giphy.gif" width="30px"></h1>
+  <h1 align="center">Hi, I'm Nikhil Kumar! 👨‍💻</h1>
   
   <p align="center">
-    <b>Senior MERN Stack Developer</b> based in India 🇮🇳<br>
-    <i>Architecting robust LMS platforms at Network Kings IT Services</i>
+    <b>Full Stack Developer (MERN) | Competitive Programmer</b><br>
+    <i>Architecting scalable LMS solutions at Network Kings IT Services</i>
   </p>
 
   <p align="center">
-    <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-    <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-    <a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+    <a href="https://www.linkedin.com/in/nikhil-kumar-04955a256"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+    <a href="mailto:nikhil84094@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+    <a href="#"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
   </p>
 </div>
 
@@ -24,20 +24,20 @@
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>👨‍💻 About Me</h3>
+      <h3>👨‍💻 Who Am I?</h3>
       <ul>
-        <li><b>Current Role:</b> Full-Stack Developer at <a href="#">Network Kings IT Services</a>.</li>
-        <li><b>Core Competency:</b> Transforming complex requirements into clean, scalable code using the <b>MERN Stack</b>.</li>
-        <li><b>Impact:</b> Contributing to Ed-Tech platforms that handle high-volume student traffic.</li>
-        <li><b>Philosophy:</b> I believe in "Code that documents itself" and "User-First Architecture."</li>
+        <li><b>Elite Cohort:</b> Proud member of the <b>Super 60 Batch</b>, a specialized group dedicated to advanced software development and logic building[cite: 13, 19].</li>
+        <li><b>Core Stack:</b> Expert in building RESTful APIs and responsive interfaces using the <b>MERN Stack</b> (MongoDB, Express, React, Node)[cite: 22].</li>
+        <li><b>Algorithmic Mindset:</b> Strong grasp of <b>DSA</b> using <b>Java & C++</b>, focusing on time complexity and efficient code[cite: 18, 24].</li>
+        <li><b>Mentor:</b> Technical trainer guiding peers in Full Stack Development and emerging tech[cite: 53, 69].</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🚀 Why work with me?</h3>
+      <h3>🚀 Technical Impact</h3>
       <ul>
-        <li><b>Full Lifecycle Ownership:</b> I handle everything from DB Schema Design (MongoDB) to Frontend State Management (Redux).</li>
-        <li><b>Performance Obsessed:</b> Skilled in reducing API latency and optimizing React re-renders.</li>
-        <li><b>Team Player:</b> Experienced in Agile workflows, code reviews, and mentoring juniors.</li>
+        <li><b>Scalability:</b> Experience optimizing schemas in <b>PostgreSQL</b> and <b>MongoDB</b> for high-performance applications[cite: 6, 26].</li>
+        <li><b>Lifecycle Ownership:</b> Managed end-to-end development from database design to frontend deployment[cite: 30].</li>
+        <li><b>Open Source:</b> Active contributor to community projects and hackathons[cite: 31, 39].</li>
       </ul>
     </td>
   </tr>
@@ -49,52 +49,55 @@
 
 <div align="center">
   
-| **Frontend** | **Backend & API** | **Database & Cloud** | **Tools** |
+| **MERN Stack** | **Languages (DSA)** | **Database & Cloud** | **Design & Tools** |
 | :---: | :---: | :---: | :---: |
-| ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) | ![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white) | ![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white) |
-| ![Redux](https://img.shields.io/badge/Redux-593D88?style=flat&logo=redux&logoColor=white) | ![ExpressJS](https://img.shields.io/badge/Express.js-404D59?style=flat) | ![Firebase](https://img.shields.io/badge/firebase-ffca28?style=flat&logo=firebase&logoColor=black) | ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) |
-| ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white) | ![REST API](https://img.shields.io/badge/REST_API-005571?style=flat&logo=azure-functions&logoColor=white) | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) |
-| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) | ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=json-web-tokens&logoColor=white) | ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white) | ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=flat&logo=visual%20studio%20code&logoColor=white) |
+| ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white) | ![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white) |
+| ![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white) | ![CPP](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white) | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) |
+| ![ExpressJS](https://img.shields.io/badge/Express.js-404D59?style=flat) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white) | ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white) |
+| ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white) | ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) | ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) | ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white) |
 
 </div>
 
 ---
 
-<h2 align="center">💼 Work Experience</h2>
+<h2 align="center">💼 Professional Experience</h2>
 
-### 🏢 **Network Kings IT Services Pvt. Ltd.** **Full-Stack Developer (MERN)** | *[Month Year] – Present*
+### 🏢 **Network Kings IT Services** | *Full-Stack Developer*
+*August 2025 - Present | Zirakpur, Punjab* [cite: 48, 50]
+* [cite_start]**LMS Architecture:** Developing scalable modules for the Learning Management System using **React.js** and **Node.js**[cite: 49].
+* **API Integration:** Building robust APIs to handle high-volume user data and authentication.
+* [cite_start]**Feature Development:** Collaborating on AI-integrated applications to enhance the student learning experience[cite: 42].
 
-> *Network Kings is a premier Ed-Tech platform providing high-quality IT training.*
+### 💻 **Godigitify Nexus** | *Web Developer*
+*June 2023 - May 2025 (2 Years) | Chandigarh* [cite: 55, 57]
+* **Full Lifecycle Dev:** Managed the end-to-end development lifecycle for multiple client projects over a 2-year tenure.
+* [cite_start]**UI/UX Optimization:** Utilized **Figma** and **Tailwind CSS** to create responsive, visually engaging interfaces[cite: 28].
+* **Performance:** Optimized web performance and SEO, directly contributing to improved client brand presence.
 
-* **LMS Development:** Spearheaded the development of core modules for the Learning Management System using **React.js** and **Node.js**, serving thousands of students.
-* **Database Optimization:** Restructured **MongoDB** schemas to improve data retrieval speeds by **40%** for high-traffic dashboards.
-* **Feature Implementation:** Integrated secure payment gateways and real-time notification systems using **Socket.io**.
-* **Code Quality:** Established ESLint and Prettier standards for the development team to ensure code consistency.
+### 🎓 **Technical Leadership Roles**
+* [cite_start]**Full Stack Trainer** @ N. K. Education (May 2025 - Aug 2025) [cite: 52, 53]
+* [cite_start]**Technical Trainer** @ Techlearns Academy (Nov 2023 - April 2025) [cite: 68, 69]
+* [cite_start]*Impact:* Conducted workshops on Web Development and Emerging Tech, mentoring students in DSA and project building[cite: 40, 37].
 
 ---
 
-<h2 align="center">🎓 Education</h2>
+<h2 align="center">🎓 Education & Certifications</h2>
 
-| **Degree / Certification** | **Institute / University** | **Year** |
+| **Degree / Certification** | **Institute** | **Timeline** |
 | :--- | :--- | :--- |
-| **B.Tech in Computer Science** | [Your University Name] | [Year - Year] |
-| **Full Stack Web Development** | [Certification Authority if any] | [Year] |
+| **B.Tech in Computer Science** | Swami Vivekanand Institute of Engineering & Technology (SVIET) | [cite_start]*2022 - 2026* [cite: 72] |
+| **JavaScript Specialist** | [Certification Authority] | [cite_start]*Certified* [cite: 10] |
+| **Super 60 Batch** | Elite Coding Cohort | [cite_start]*Member* [cite: 13] |
 
 ---
 
-<h2 align="center">📈 GitHub Activity</h2>
+<h2 align="center">📈 Coding Activity</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="160" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="160" alt="languages graph" />
+  <img src="https://github-readme-stats.vercel.app/api?username=[YOUR_GITHUB_USERNAME]&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="160" alt="stats graph" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_GITHUB_USERNAME]&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="160" alt="languages graph" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" width="100%"/>
-</div>
-
----
-
-<div align="center">
-  <i>Let's build something amazing together.</i>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_GITHUB_USERNAME]&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" width="100%"/>
 </div>
