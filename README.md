@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=3F51B5&center=true&vCenter=true&width=435&lines=Full+Stack+Developer+(MERN);DSA+in+Java+%26+C%2B%2B;Super+60+Batch+Member;Scalable+System+Architecture" alt="Typing SVG" />
   
-  <img src="https://github.com/YourUsername/YourRepo/blob/main/profile-pic.png?raw=true" width="150" height="150" style="border-radius: 50%; border: 4px solid #3F51B5;" alt="Nikhil Kumar"/>
+  <img src="(https://media.licdn.com/dms/image/v2/D5603AQHgy2C3D2IWnQ/profile-displayphoto-scale_400_400/B56ZuSar_pHYAg-/0/1767688029093?e=1770854400&v=beta&t=h_MZCiA5ZANDn2LGYNg3enVYLQi_r-lF7js9hUBn3Vk)" width="150" height="150" style="border-radius: 50%; border: 4px solid #3F51B5;" alt="Nikhil Kumar"/>
 
   <h1 align="center">Hi, I'm Nikhil Kumar! 👨‍💻</h1>
   
@@ -26,9 +26,9 @@
     <td width="50%" valign="top">
       <h3>👨‍💻 Who Am I?</h3>
       <ul>
-        <li><b>Elite Cohort:</b> Proud member of the <b>Super 60 Batch</b>, a specialized group dedicated to advanced software development and logic building[cite: 13, 19].</li>
-        <li><b>Core Stack:</b> Expert in building RESTful APIs and responsive interfaces using the <b>MERN Stack</b> (MongoDB, Express, React, Node)[cite: 22].</li>
-        <li><b>Algorithmic Mindset:</b> Strong grasp of <b>DSA</b> using <b>Java & C++</b>, focusing on time complexity and efficient code[cite: 18, 24].</li>
+        <li><b>Elite Cohort:</b> Proud member of the <b>Super 60 Batch</b>, a specialized group dedicated to advanced software development and logic building.</li>
+        <li><b>Core Stack:</b> Expert in building RESTful APIs and responsive interfaces using the <b>MERN Stack</b> (MongoDB, Express, React, Node).</li>
+        <li><b>Algorithmic Mindset:</b> Strong grasp of <b>DSA</b> using <b>Java & C++</b>, focusing on time complexity and efficient code.</li>
         <li><b>Mentor:</b> Technical trainer guiding peers in Full Stack Development and emerging tech[cite: 53, 69].</li>
       </ul>
     </td>
@@ -63,41 +63,41 @@
 <h2 align="center">💼 Professional Experience</h2>
 
 ### 🏢 **Network Kings IT Services** | *Full-Stack Developer*
-*August 2025 - Present | Zirakpur, Punjab* [cite: 48, 50]
-* [cite_start]**LMS Architecture:** Developing scalable modules for the Learning Management System using **React.js** and **Node.js**[cite: 49].
+*August 2025 - Present | Zirakpur, Punjab* 
+* **LMS Architecture:** Developing scalable modules for the Learning Management System using **React.js** and **Node.js**.
 * **API Integration:** Building robust APIs to handle high-volume user data and authentication.
-* [cite_start]**Feature Development:** Collaborating on AI-integrated applications to enhance the student learning experience[cite: 42].
+* **Feature Development:** Collaborating on AI-integrated applications to enhance the student learning experience.
 
 ### 💻 **Godigitify Nexus** | *Web Developer*
-*June 2023 - May 2025 (2 Years) | Chandigarh* [cite: 55, 57]
+*June 2023 - May 2025 (2 Years) | Chandigarh* 
 * **Full Lifecycle Dev:** Managed the end-to-end development lifecycle for multiple client projects over a 2-year tenure.
-* [cite_start]**UI/UX Optimization:** Utilized **Figma** and **Tailwind CSS** to create responsive, visually engaging interfaces[cite: 28].
+* **UI/UX Optimization:** Utilized **Figma** and **Tailwind CSS** to create responsive, visually engaging interfaces.
 * **Performance:** Optimized web performance and SEO, directly contributing to improved client brand presence.
 
 ### 🎓 **Technical Leadership Roles**
-* [cite_start]**Full Stack Trainer** @ N. K. Education (May 2025 - Aug 2025) [cite: 52, 53]
-* [cite_start]**Technical Trainer** @ Techlearns Academy (Nov 2023 - April 2025) [cite: 68, 69]
-* [cite_start]*Impact:* Conducted workshops on Web Development and Emerging Tech, mentoring students in DSA and project building[cite: 40, 37].
+* **Full Stack Trainer** @ N. K. Education (May 2025 - Aug 2025)
+* **Technical Trainer** @ Techlearns Academy (Nov 2023 - April 2025)
+* *Impact:* Conducted workshops on Web Development and Emerging Tech, mentoring students in DSA and project building[cite: 40, 37].
 
 ---
 
 <h2 align="center">🎓 Education & Certifications</h2>
 
-| **Degree / Certification** | **Institute** | **Timeline** |
+| **Degree / Certification** | **Institute** | 
 | :--- | :--- | :--- |
-| **B.Tech in Computer Science** | Swami Vivekanand Institute of Engineering & Technology (SVIET) | [cite_start]*2022 - 2026* [cite: 72] |
-| **JavaScript Specialist** | [Certification Authority] | [cite_start]*Certified* [cite: 10] |
-| **Super 60 Batch** | Elite Coding Cohort | [cite_start]*Member* [cite: 13] |
+| **B.Tech in Computer Science** | Swami Vivekanand Institute of Engineering & Technology (SVIET) |
+| **JavaScript Specialist** | [Certification Authority] | 
+| **Super 60 Batch** | Elite Coding Cohort | 
 
 ---
 
 <h2 align="center">📈 Coding Activity</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[YOUR_GITHUB_USERNAME]&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="160" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_GITHUB_USERNAME]&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="160" alt="languages graph" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Nicoder162004&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="160" alt="stats graph" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nicoder162004&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="160" alt="languages graph" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_GITHUB_USERNAME]&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nicoder162004&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" width="100%"/>
 </div>
