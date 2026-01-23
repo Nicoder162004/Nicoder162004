@@ -1,7 +1,4 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=3F51B5&center=true&vCenter=true&width=435&lines=Full+Stack+Developer+(MERN);DSA+in+Java+%26+C%2B%2B;Super+60+Batch+Member;Scalable+System+Architecture" alt="Typing SVG" />
-  
-  <img src="(https://media.licdn.com/dms/image/v2/D5603AQHgy2C3D2IWnQ/profile-displayphoto-scale_400_400/B56ZuSar_pHYAg-/0/1767688029093?e=1770854400&v=beta&t=h_MZCiA5ZANDn2LGYNg3enVYLQi_r-lF7js9hUBn3Vk)" width="150" height="150" style="border-radius: 50%; border: 4px solid #3F51B5;" alt="Nikhil Kumar"/>
 
   <h1 align="center">Hi, I'm Nikhil Kumar! 👨‍💻</h1>
   
@@ -83,11 +80,51 @@
 
 <h2 align="center">🎓 Education & Certifications</h2>
 
-| **Degree / Certification** | **Institute** | 
-| :--- | :--- | :--- |
-| **B.Tech in Computer Science** | Swami Vivekanand Institute of Engineering & Technology (SVIET) |
-| **JavaScript Specialist** | [Certification Authority] | 
-| **Super 60 Batch** | Elite Coding Cohort | 
+<table width="100%">
+  <tr>
+    <td width="40" align="center">🎓</td>
+    <td width="600">
+      <b>Bachelor of Technology (Computer Science)</b><br>
+      <i>Swami Vivekanand Institute of Engineering & Technology (SVIET)</i>
+    </td>
+    <td width="200" align="right">
+      <img src="https://img.shields.io/badge/2022%20-%202026-Expected-007EC6?style=flat-square&logo=google-scholar&logoColor=white" />
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">🚀</td>
+    <td>
+      <b>Super 60 Batch (Elite Coding Cohort)</b><br>
+      <i>Selected for advanced training in DSA & System Design</i>
+    </td>
+    <td align="right">
+      <img src="https://img.shields.io/badge/Status-Member-F7DF1E?style=flat-square&logo=spacex&logoColor=black" />
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">📜</td>
+    <td>
+      <b>JavaScript Specialist Certification</b><br>
+      <i>Certified Professional</i>
+    </td>
+    <td align="right">
+      <img src="https://img.shields.io/badge/Verified-Certificate-2EA44F?style=flat-square&logo=udemy&logoColor=white" />
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">🏫</td>
+    <td>
+      <b>Intermediate (Science)</b><br>
+      <i>Annada College, Hazaribag</i>
+    </td>
+    <td align="right">
+      <img src="https://img.shields.io/badge/2020%20-%202022-Completed-secondary?style=flat-square&color=lightgrey" />
+    </td>
+  </tr>
+</table>
 
 ---
 
